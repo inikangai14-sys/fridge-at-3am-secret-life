@@ -4,10 +4,14 @@
 Writes one 1024x1024 PNG to /output/entry.png.
 
 The picture itself (fridge.png, shipped in this repo) was drawn fresh for this
-bounty with a deterministic Pillow/numpy generator run on the builder's
-machine. The grader container has no Pillow and no fonts, so this entrypoint
-is standard-library only: it just copies the finished PNG to the output
-directory, byte for byte. Re-running it always produces the identical file.
+bounty with the deterministic Pillow/numpy generator in draw_fridge.py, run
+on the builder's machine: a pink cake with a real wedge missing (layered cut
+faces, empty plate, fork and crumbs), wearing sunglasses and a moustache and
+combing its frosting over the cut, watched by the milk, pickles, leftovers
+and eggs under the fridge bulb at 3:00. The grader container has no Pillow
+and no fonts, so this entrypoint is standard-library only: it just copies the
+finished PNG to the output directory, byte for byte. Re-running it always
+produces the identical file.
 
 Output directory resolution (in order):
   1. $MAKEFUN_OUTPUT_DIR, when set by the kit driver
